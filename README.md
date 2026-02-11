@@ -23,12 +23,14 @@ JDBC Labs – Java & MySQL
 
   Console:
 
-  ![WhatsApp Image 2026-02-11 at 17 26 08](https://github.com/user-attachments/assets/63b0e006-fc04-4ab4-969c-e437d161fef9)
+![WhatsApp Image 2026-02-11 at 20 40 55](https://github.com/user-attachments/assets/e9beff6f-e756-4e1c-83e4-1f1036a95e6f)
+
 
   
   MySQL:
 
-  ![WhatsApp Image 2026-02-11 at 17 26 43](https://github.com/user-attachments/assets/7692da83-3bb4-4f6a-9aa7-7d76308964ec)
+![WhatsApp Image 2026-02-11 at 20 55 34](https://github.com/user-attachments/assets/009db3c9-5cbb-472a-a282-ff801624a2ce)
+
 
   
  Lab 2 : Gestion des Employés et Machines (DAO)
@@ -54,11 +56,15 @@ JDBC Labs – Java & MySQL
  Console:
 -TestMachine:
 
-![WhatsApp Image 2026-02-11 at 12 49 26](https://github.com/user-attachments/assets/5cbd9179-b47f-4f94-885c-7ac678021ee2)
+![WhatsApp Image 2026-02-11 at 21 09 23](https://github.com/user-attachments/assets/3a1337ed-12ca-445b-8b0e-f7cedebfd480)
+
+
 
 -TestEmploye:
 
-![WhatsApp Image 2026-02-11 at 12 50 29](https://github.com/user-attachments/assets/29a72bf7-4b1f-404c-9d99-0ad36db5ea3b)
+![WhatsApp Image 2026-02-11 at 21 09 57](https://github.com/user-attachments/assets/31bef385-3f16-4f79-8cb1-4c6cedca062d)
+
+
 
  MySQL:
 
